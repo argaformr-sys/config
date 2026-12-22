@@ -1,0 +1,17 @@
+{
+  "openai": {
+    "endpoint": "https://router.bangunweb.com/v1/responses",
+    "apiKey": "bwr_live_7ii2b8szfexbil6fe2w0r6iuyfcuch0nkdoeqy0n",
+    "model": "",
+    "maxOutputTokens": 1024
+  },
+  "firebase": {
+    "apiKey": "AIzaSyA108T7I4_bqFow1GUye9Z5-Iv62iIMCXc",
+    "authDomain": "satanxd-global-chat.firebaseapp.com",
+    "projectId": "satanxd-global-chat",
+    "appId": "1:990211157205:web:d3ac49b206b3238668065c",
+    "storageBucket": "satanxd-global-chat.firebasestorage.app",
+    "messagingSenderId": "990211157205"
+  },
+  "promptFile": "Promt.txt"
+}
